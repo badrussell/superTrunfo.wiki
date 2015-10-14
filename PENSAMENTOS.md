@@ -1,5 +1,3 @@
-Welcome to the Super Trunfo wiki!
-
 # Pensamentos
 * Fazer tudo em Class separadas
   * Class Carta
